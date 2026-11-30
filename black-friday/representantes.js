@@ -430,6 +430,8 @@ BLACK_FRIDAY.frentes.representantes = {
       id: "d3",
       nome: "Semana Black",
       fase: 2,
+      resumo: "encerrado",
+      resultado: "Encerrado em 27/11. 13 representantes bateram meta e 23 venderam na Semana Black. Quem bateu cada meta, o Relâmpago Black Friday e as Lemoritas dos prêmios finais no [relatório do Desafio 3 · representantes](https://bealemoritz.github.io/desafio1-black/desafio3/representantes/).",
 
       // 01 · REGRAS E PRÊMIOS
       regras: {
