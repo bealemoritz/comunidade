@@ -417,6 +417,8 @@ BLACK_FRIDAY.frentes.afiliadas = {
       id: "d3",
       nome: "Semana Black",
       fase: 2,
+      resultadoTitulo: "Resultado final",
+      resultado: "Encerrado em 27/11: 5 afiliadas fecharam numa meta (vendas de 20 a 27/11, só de vídeos postados no período e lives, com vídeo em pelo menos 4 dos 8 dias). Dias com vídeo, itens e quem ficou perto no [relatório final do Desafio 3 · afiliadas](https://bealemoritz.github.io/desafio1-afiliadas/desafio3/).\n\n**R$ 1.200:** @juju.shoop\n**R$ 300:** @rubiangeloficial\n**R$ 70:** @aline.creator, @anapaulamalinski, @andreia.vantroba\n\nPix em 10/12.",
 
       // 01 · REGRAS E PRÊMIOS
       regras: {
