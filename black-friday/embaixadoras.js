@@ -421,7 +421,7 @@ BLACK_FRIDAY.frentes.embaixadoras = {
       nome: "Semana Black",
       fase: 2,
       resultadoTitulo: "Resultado",
-      resultado: "Encerrado em 27/11: 36 embaixadoras cumpriram a missão de conteúdo (R$ 100) e 11 delas levam também o bônus de venda. Lista completa, mapa de stories e pedidos no [relatório do Desafio 3 · embaixadoras](https://bealemoritz.github.io/desafio1-black/desafio3/). Antes do Pix, conferir se elas aparecem falando nos conteúdos e descontar cancelamentos.",
+      resultado: "Encerrado em 27/11: 37 embaixadoras cumpriram a missão de conteúdo (R$ 100) e 11 delas levam também o bônus de venda. Lista completa, mapa de stories e pedidos no [relatório do Desafio 3 · embaixadoras](https://bealemoritz.github.io/desafio1-black/desafio3/). Antes do Pix, conferir se elas aparecem falando nos conteúdos e descontar cancelamentos.",
 
       // 01 · REGRAS E PRÊMIOS
       regras: {
