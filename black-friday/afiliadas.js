@@ -22,12 +22,12 @@ BLACK_FRIDAY.frentes.afiliadas = {
   // embaixo dos cards dos desafios.
   premios: {
     titulo: "Prêmios finais",
-    periodo: "Já anunciados · período de 16/10 a 27/11",
+    periodo: "Resultado · período de 16/10 a 27/11 · Pix em 10/12",
     itens: [
-      { titulo: "LM Black · R$ 3.000", texto: "Para quem mais vendeu no período. Quem leva não concorre às outras." },
-      { titulo: "Presença Black · R$ 500", texto: "Para quem esteve em cena em mais dias, com pelo menos 1 vídeo postado por dia. Empate desempata por venda." },
-      { titulo: "Alcance Black · R$ 500", texto: "Para o vídeo de maior alcance no período." },
-      { titulo: "Lemorita Revelação · R$ 500", texto: "Para quem mais vendeu entre as afiliadas que nunca tinham vendido antes de 15/10." },
+      { titulo: "LM Black · R$ 3.000", texto: "Para quem mais vendeu no período. Quem leva não concorre às outras.\n\n**Vencedora: @juju.shoop**" },
+      { titulo: "Presença Black · R$ 500", texto: "Para quem esteve em cena em mais dias, com pelo menos 1 vídeo postado por dia. Empate desempata por venda.\n\n**Vencedora: @jessicanunesnogueira** (vídeo em todos os 43 dias)" },
+      { titulo: "Alcance Black · R$ 500", texto: "Para o vídeo de maior alcance no período.\n\n**Vencedora: @marioficialshop**" },
+      { titulo: "Lemorita Revelação · R$ 500", texto: "Para quem mais vendeu entre as afiliadas que nunca tinham vendido antes de 15/10.\n\n**Vencedora: @thaismaluly**" },
     ],
     ativaIntro: "Concorre quem participou **ativamente das 3 fases**. O que conta como ativa em cada uma:",
     ativa: [
